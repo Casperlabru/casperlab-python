@@ -1,0 +1,7 @@
+include README.ru.md
+recursive-include examples *.py
+recursive-include tests *.py
+include OPERATIONS.md
+include tests/hosting.json
+include tests/portal.json
+include CHANGELOG.md SECURITY.md LICENSE

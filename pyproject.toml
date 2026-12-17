@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "casperlab"
+version = "1.0.0"
+description = "Python client for the CasperLab API"
+requires-python = ">=3.10"
+readme = "README.md"
+
+license = "MIT"
+license-files = ["LICENSE"]
+
+[project.urls]
+Repository = "https://github.com/Apelsin2020/casperlab-python"
+Documentation = "https://lk.casperlab.ru/docs/api"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+casperlab = ["py.typed"]
